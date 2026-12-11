@@ -220,7 +220,7 @@ const UMA_FILTER_RULES = {
       "vollpfosten", "conchetumare", "diomaledetto", "eiaculazione", "eichellecker", "masterbating",
       "masterbation", "masturbacion", "masturbación", "masturbieren", "spearchucker", "transvestite",
       "carpetmuncher", "conchetumadre", "madonnamaiala", "masturbazione", "muerdealmohadas",
-      "mannaggialamadonna", "mamame", "cygames"
+      "mannaggialamadonna", "mamame", "cygames", "funnyo"
     ],
     "literal_phrase": ["le pen"],
     "space_context": {
